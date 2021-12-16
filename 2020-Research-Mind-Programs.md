@@ -1,10 +1,11 @@
 
 ## 2020 Winter RM Camp
-* US Constitution
-* 5 Days
-* Research Topic: Who and how US constitution was written up?
+* Main Topic: US Constitution
+* Length: 5 Days
+* Research Topic: Who and how US constitution was written?
 
 
-![PowerPoint](./US_Constitution.png)
+![PowerPoint](https://r3cubed.github.io/US_Constitution.png width=150 height=280)
 
-This helped me know how the Word of God influenced the US Constitution, and I also learned how the document that allows us freedom to worship God
+This helped me know how the Word of God influenced the US Constitution, and I also learned how the document that allows us freedom to worship God. I thought how one huge, powerful country runs through this single document. John Witherspoon, one of the Founding Fathers of the United States, was a minister. God is behind everything. 😃 Like the Founding Fathers, I wish to go in deep to something, researching, thinking, and studying deeply. 
+~Promise
