@@ -1,13 +1,6 @@
-
 ***
-
 ## 2021 Winter RM Camp
-### Research Topics:
-1. Who is the best doctor?
-2. Lake conundrum and the puppet masters 
-
 ***
-
 ### Format
 - Zoom meeting from 9 am until 8 pm
 - Independent research
