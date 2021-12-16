@@ -4,5 +4,7 @@
 * 5 Days
 * Research Topic: Who and how US constitution was written up?
 
-Anonymous' 
-![](US_Constitution.jpg)
+
+![PowerPoint](./US_Constitution.png)
+
+This helped me know how the Word of God influenced the US Constitution, and I also learned how the document that allows us freedom to worship God
