@@ -12,17 +12,6 @@
 - Zoom meeting from 9 am until 8 pm
 - Independent research
 - Team discussions and presentation
-***
-Deep breathing & Prayer
-Perspective change
-Team Research Activity #2
-Lunch
-Team Research Activity #3
-Final Presentations (with Parents)
-Dinner
-Final Presentations (with Parents)
-Deep breathing & Prayer
-
 
 ### Daily schedule
 
