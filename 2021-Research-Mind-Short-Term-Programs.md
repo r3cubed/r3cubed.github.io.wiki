@@ -6,6 +6,11 @@
 - Independent research
 - Team discussions and presentation
 
+### How to join
+
+- You will receive an zoom invite
+- Secure a quiet and undisturbed place with camera on
+
 ### Daily schedule
 
 | Time |  Day 1 | Day 2|
