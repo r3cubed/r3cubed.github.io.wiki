@@ -28,9 +28,3 @@
 | 7:45 - 8:00 pm  | Deep breathing & Prayer| Deep breathing & Prayer| 
 
 ***
-
-## 2020 Winter RM Camp
-* US Constitution
-* 5 Days
-* Research Topic: Who and how US constitution was written up?
-
