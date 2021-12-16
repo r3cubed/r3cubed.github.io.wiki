@@ -2,7 +2,7 @@
 ## 2020 Winter RM Camp
 * Main Topic: US Constitution
 * Length: 5 Days
-* Research Topic: Who and how US constitution was written?
+* Research Topic: Who and how wrote US constitution?
 
 
 ![PowerPoint](https://r3cubed.github.io/US_Constitution.png width=150 height=280)
