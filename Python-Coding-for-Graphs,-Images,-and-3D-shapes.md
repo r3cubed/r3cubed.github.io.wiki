@@ -31,4 +31,4 @@ Official starting date will be also announced here and progress will be shared.
 If you are interested in volunteering, please fill out the same [form](https://forms.gle/rNg3JbnSYGNqXJ8N8).
 
 ## To parents and philanthropists 
-Although this program do not ask you to pay any tuition or fee, any amount of donations will be appreciated to pay operating costs (zoom meetings, books and other digital materials to share) and to show appreciation to teaching assistants and other helping hands. 
+Although this program does not ask for any tuition or fee, any amount of donations will be appreciated to cover operating costs, for example, zoom meetings, books and other digital materials. Your donations will thank teaching assistants and other helping hands for their time and servies.
