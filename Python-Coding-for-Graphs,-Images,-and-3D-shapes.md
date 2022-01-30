@@ -14,10 +14,19 @@ I am planning to start a new python programming series with emphasis on graphs, 
 * Missioning ceremony at the college freshman year
 
 ## How?
-* Tentatively 6 PM ET every Saturdays. 
-* Online weekly meetings. 
+* Tentatively 6 PM ET every Saturdays
+* 5 month long program, one hour weekly meeting
+* 2-4 hour self-guided reading/research/practice is required every week
+* 2 months for coding only and remaining 3 months to solve mathematics and physics problems with python
 * Please fill out the form in the [link](https://forms.gle/rNg3JbnSYGNqXJ8N8).
 You will be contacted for an interview and accepted students will be notified when the program starts.
+
+## Benefits
+Those who finishes the training successfully will be considered for
+* Teaching assistants for future python coding programs
+* 5 day research mind camps
+* Summer research interns (financial analysis, AI/ML projects, {RE}^3 projects)
+* {RE}^3 projects focus on Reading, Research and Reinterpretation to understand both art and technology and their interaction
 
 ##  When it will starts
 It will be most likely to start no later than early March. 
