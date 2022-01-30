@@ -6,7 +6,7 @@ I have taught elementary to high school kids mathematics, python programming, an
 I am planning to start a new python programming series with emphasis on graphs, images, 3d contents. Of course, we connect what we code with behind mathematics, in particular, algebra, geometry, and calculus. This will be experimental, which means we will be pleasantly surprised to see what will happen and decide what we need to do next. The next steps will be guided by the outcomes of previous steps. That is the fun part of research and new discoveries. So, our meetings will be filled with interactive sessions, and independent  or group studies. no lectures! No programming experience is required. However, every one is expected to build python programming skill fast. With clear goals and objectives, students are supposed to find python data structures and algorithms. This is called need-based or goal-oriented learning. We pick up tools and skills as needed. It is kind of survival games. We need to quickly figure out what's needed and what's available out there. Once problems are solved with simple, maybe inefficient, suboptimal solutions, we will revisit the problem and improve the solutions!  
 
 ## How
-* Tentatively 6 PM ET every Saturdays
+* Tentatively 5 or 6 PM ET every Saturdays
 * 5 month long program, one hour weekly meeting
 * 2-4 hour self-guided reading/research/practice is required every week
 * 2 months for coding only and remaining 3 months to solve mathematics and physics problems with python
