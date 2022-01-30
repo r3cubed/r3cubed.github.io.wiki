@@ -1,3 +1,7 @@
+## Theme
+* Solve mathematics and physics problems with python programming
+* Play with easy-to-understand graphs, images, and 3D shapes  
+
 
 ## Why 
 I have taught elementary to high school kids mathematics, python programming, and research in the past years. After witnessing promising outcomes and capabilities that are untapped, abandoned, and unrealized, I am about to start a new program that seems to intimidating and overwhelming. I firmly and absolutely believe that kids are capable of understanding and enjoying challenges and complex issues that we are trying to avoid when they are motivated and when right approaches are introduced. 
