@@ -6,7 +6,7 @@
 ## Problem solving courses
 * [week 1-3](https://www.coursera.org/learn/computational-thinking-problem-solving)
 
-## python books
+## Python books
 * free ebook [Think Python 2e](https://greenteapress.com/wp/think-python-2e/)
 * Learning Python: Powerful Object-Oriented Programming
 * Fluent Python: Clear, Concise, and Effective Programming 2nd Edition
