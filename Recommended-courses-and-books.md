@@ -1,0 +1,18 @@
+
+## Python courses
+* [4 week crash course](https://www.coursera.org/learn/python-crash-course)
+* [week 4](https://www.coursera.org/learn/computational-thinking-problem-solving)
+
+## Problem solving courses
+* [week 1-3](https://www.coursera.org/learn/computational-thinking-problem-solving)
+
+## python books
+* free ebook [Think Python 2e](https://greenteapress.com/wp/think-python-2e/)
+* Learning Python: Powerful Object-Oriented Programming
+* Fluent Python: Clear, Concise, and Effective Programming 2nd Edition
+
+## Algorithms and computational thinking
+* Programming Pearls
+
+## Learning, Reading
+* How to Read a Book: The Classic Guide to Intelligent Reading
