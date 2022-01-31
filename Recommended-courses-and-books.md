@@ -2,6 +2,7 @@
 ## Python courses
 * [Python crash course](https://www.coursera.org/learn/python-crash-course)
 * [Computational thinking week 4](https://www.coursera.org/learn/computational-thinking-problem-solving)
+* [Python Programming: A Concise Introduction](https://www.coursera.org/learn/python-programming-introduction)
 
 ## Problem solving courses
 * [Computational thinking for problem solving week 1-3](https://www.coursera.org/learn/computational-thinking-problem-solving)
