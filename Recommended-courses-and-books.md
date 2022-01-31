@@ -4,7 +4,8 @@
 * [week 4](https://www.coursera.org/learn/computational-thinking-problem-solving)
 
 ## Problem solving courses
-* [week 1-3](https://www.coursera.org/learn/computational-thinking-problem-solving)
+* [Computational thinking for problem solving week 1-3](https://www.coursera.org/learn/computational-thinking-problem-solving)
+* [Problem solving using computational thinking](https://www.coursera.org/learn/compthinking)
 
 ## Python books
 * free ebook [Think Python 2e](https://greenteapress.com/wp/think-python-2e/)
