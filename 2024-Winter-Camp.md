@@ -21,9 +21,9 @@ This year, we will find out what Lincoln taught himself and how Abraham Lincoln 
 ### Daily schedule
 
 | Time |  Day 1 | Day 2| Day 3|
-| ------ | ------ | ------|
-| 9:00 - 10:00 am   | | | |
-| 10:00 - 11:00 am  | | | |
-| 11:00 - 12:00 pm  | | | |
+| ------ | ------ | ------| -----|
+| 9:00 - 10:00 am   | D1 |D2| D3|
+| 10:00 - 11:00 am  | D1 |D2 |D3 |
+| 11:00 - 12:00 pm  | D1| D2|D3 |
 
 ***
