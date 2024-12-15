@@ -26,4 +26,11 @@ This year, we will find out what Lincoln taught himself and how Abraham Lincoln 
 | 10:00 - 11:00 am  | What I know vs. What I should know | Law | Presentation |
 | 11:00 - 12:00 pm  | Presentation |  Presentation | Presentation |
 
+### References
+- 기하학 세상을 설명하다 - 만물의 기저에 숨어 있는 기하학
+- Shape: The Hidden Geometry of Information, Biology, Strategy, Democracy, and Everything Else
+
+
 ***
+
+
