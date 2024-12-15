@@ -22,8 +22,8 @@ This year, we will find out what Lincoln taught himself and how Abraham Lincoln 
 
 | Time |  Day 1 | Day 2| Day 3|
 | ------ | ------ | ------| -----|
-| 9:00 - 10:00 am   | D1 |D2| D3|
-| 10:00 - 11:00 am  | D1 |D2 |D3 |
-| 11:00 - 12:00 pm  | D1| D2|D3 |
+| 9:00 - 10:00 am   | Lincoln |Distance and Area| Research|
+| 10:00 - 11:00 am  | What I know vs. What I should know | Law | Presentation |
+| 11:00 - 12:00 pm  | Presentation |  Presentation | Presentation |
 
 ***
